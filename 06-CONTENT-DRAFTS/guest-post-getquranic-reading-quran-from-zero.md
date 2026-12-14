@@ -2,7 +2,7 @@
 
 Site rules read from https://www.getquranic.com/write/ on 2026-12-14: beginner/revert audience, minimal Arabic terms, academic but conversational, avoid "we/us", Quran-referenced, 1,000 words minimum (2,000 ideal), doc/docx/odt upload, Arial 14, title 22, H1 18, H2 16, italic Quran verses and Arabic terms, "(pbuh)" after the Prophet's name, references at the end. The page says nothing about author bios or link attributes, so ask in the covering note. Submission: the form on that page, or support@getquranic.com.
 
-Owner to check before submission: word count (~1,300 now, aim for 1,500+ after your edits), a real teacher review of the Arabic points, and verse references against a Quran text.
+Owner to check before submission: word count (the article body is only about 850 words, GetQuranic needs at least 1,000, so it must be extended before submitting), a real teacher review of the Arabic points, and verse references against a Quran text.
 
 ---
 
