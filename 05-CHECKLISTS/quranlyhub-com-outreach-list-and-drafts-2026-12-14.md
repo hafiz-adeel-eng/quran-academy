@@ -70,3 +70,10 @@ Site | Verified contact page | Type (guest/directory) | Target page | Date sent 
 2. Confirm academy contact details to use in forms.
 3. Decide on Alim.org (paid, sponsored).
 4. Connect laptop (Chrome) so forms can be opened and filled. Until then, the owner opens the pages or waits.
+
+## Sent log (2026-12-14, sent from the owner's Gmail on his instruction)
+| To | What | Status |
+|---|---|---|
+| support@getquranic.com | Article "How to Start Reading the Quran From Zero" (.docx attached), author line "QuranlyHub editorial team", asks about bio/link/nofollow | Sent, awaiting reply. Follow up once after 7 days |
+| hello@quranacademy.io | Topic proposal, Quran Memorization category (hifz revision routine) | Sent, awaiting reply (they say 1-2 weeks) |
+Note: the article was not reviewed by a teacher or scholar; the owner chose to proceed.
