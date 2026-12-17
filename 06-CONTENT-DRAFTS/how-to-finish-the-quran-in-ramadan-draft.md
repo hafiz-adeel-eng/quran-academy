@@ -31,7 +31,7 @@ Allah says that Ramadan is the month in which the Quran was revealed (Quran 2:18
 
 - The widely used Madinah mushaf has 604 pages.
 - It is divided into 30 juz, so each juz is about 20 pages.
-- Ramadan has 29 or 30 days.
+- Ramadan has 29 or 30 days, depending on the moon.
 
 Finishing in exactly 30 days therefore needs 20 pages a day. Everything else in this article is about fitting those 20 pages into a real day, or choosing a slower pace that starts earlier. If you want the page count explained in more detail, see [how many pages are in the Quran](/how-many-pages-in-the-quran/).
 
@@ -65,9 +65,9 @@ Readers differ a great deal. Before Ramadan, read one juz on an ordinary day, wi
 
 ## Build in buffer days
 
-Plan to finish with 2 or 3 days to spare. Illness, travel and long days happen. If you fall behind, add a small extra amount to each of the next few days. Do not try to repay three missed days in one sitting, because that is how a plan collapses.
+Illness, travel and long days happen, so leave some room. On the 20-page plan, the easiest buffer is to start reading 2 or 3 days before Ramadan, or to read 22 pages a day. If Ramadan turns out to have 29 days, you need about 21 pages a day. On the 15 and 10 page plans the buffer is already built in. If you fall behind, add a small extra amount to each of the next few days. Do not try to repay three missed days in one sitting, because that is how a plan collapses.
 
-Some days, such as for women who cannot read from the mushaf at certain times, the daily share has to change. Follow the guidance you normally follow, spread the pages over the remaining days, and ask a qualified scholar for any ruling you are unsure about.
+Some people will have days when they cannot read from the mushaf, for example women at certain times of the month. In that case, follow the guidance you normally follow, spread the pages over the remaining days, and ask a qualified scholar about anything you are unsure of.
 
 ## If reading is still slow or uncertain
 
