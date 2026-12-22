@@ -20,3 +20,8 @@
 - Content: makharij/sifat order, noon sakinah and tanween (4 rules, 6+6+1+15=28 letters), meem sakinah (3), madd (2/4-5/4-5/6 counts, Hafs from Asim), ghunnah, qalqalah, heavy letters, practice routine, mistakes, links to 4 existing tajweed pages and the trial. 6 FAQ, FAQPage JSON-LD valid. Rank Math title, meta, focus keyword "tajweed rules" set. Featured image 469 reused.
 - Skills used: content-strategy (gap check), ai-seo (answer-first + FAQ), copywriting/ai-tells (no em dashes).
 - Needs a tajweed teacher check of the rules and Arabic examples before publishing. Not measured: search volume or ranking.
+
+### Update 2026-12-22: tajweed rules article PUBLISHED
+- Live: https://quranlyhub.com/tajweed-rules-explained-with-examples/ (post 4516). Live check: 200, index robots, 2 ld+json blocks, 0 invalid, 1 FAQPage, Arabic renders, in post-sitemap.
+- Internal link added from post 315 (tajweed-for-beginners-where-to-start). Backup: post meta `_qh_backup_content_20261222`.
+- Owner to do: GSC Request indexing; ask a tajweed teacher to check the rules.
