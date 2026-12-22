@@ -13,3 +13,10 @@
 - Rank Math title/meta/focus keyword set. FAQPage JSON-LD valid, 1 FAQPage node live. In post-sitemap.xml. 0 em dashes.
 - Religious content was NOT reviewed by a qualified scholar. Ayah and hadith references (2:183, 2:184, 2:185, 17:9, 10:57; Bukhari and Muslim on fasting as a shield; Bukhari on false speech) should be checked by a scholar. Fix any wording on request.
 - Not measured: search volume or rankings. "Benefits of fasting" is a very competitive query.
+
+## Third article (DRAFT, not live): Tajweed Rules Explained With Examples (post 4516)
+- Created 2026-12-22 as a WordPress draft. Preview: https://quranlyhub.com/?p=4516&preview=true (logged-in only). Slug to publish: /tajweed-rules-explained-with-examples/
+- Why: 5 tajweed pages exist but none is a rules guide with examples (they mention noon sakinah and madd only in passing). Different intent: "tajweed rules".
+- Content: makharij/sifat order, noon sakinah and tanween (4 rules, 6+6+1+15=28 letters), meem sakinah (3), madd (2/4-5/4-5/6 counts, Hafs from Asim), ghunnah, qalqalah, heavy letters, practice routine, mistakes, links to 4 existing tajweed pages and the trial. 6 FAQ, FAQPage JSON-LD valid. Rank Math title, meta, focus keyword "tajweed rules" set. Featured image 469 reused.
+- Skills used: content-strategy (gap check), ai-seo (answer-first + FAQ), copywriting/ai-tells (no em dashes).
+- Needs a tajweed teacher check of the rules and Arabic examples before publishing. Not measured: search volume or ranking.
