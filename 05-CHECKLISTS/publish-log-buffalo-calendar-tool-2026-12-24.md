@@ -7,3 +7,7 @@
   One tool per page (uses element ids). Keep unique local content on every city page (no name-swap pages).
 - Verified: PHP times within 2 minutes of the adhanpy library (ISNA) on 7 dates incl. DST changes; no overflow or clipped cells at 360px and 1366px; tabs, month paging, method and Asr switches work; no JS errors.
 - Not verified: against a Buffalo masjid timetable; Print and Share buttons on real devices.
+
+## Arlington, TX added
+- https://quranlyhub.com/muslim-prayer-times-arlington-tx/ (tool city key `arlington-tx`). Masjid names come from third-party listings, not verified with the masajid.
+- Link added on /locations/usa/dallas-fort-worth/ (page 1241, backup meta `_qh_backup_elementor_20261224`).
