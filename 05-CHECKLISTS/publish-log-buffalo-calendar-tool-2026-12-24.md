@@ -17,3 +17,6 @@
 
 ## Portland, OR added
 - https://quranlyhub.com/muslim-prayer-times-portland-or/ (tool city key `portland-or`). Masjid names from third-party listings. Linked from the Islamic date today page.
+
+## Ann Arbor, MI added ("arbor" in the request read as Ann Arbor)
+- https://quranlyhub.com/muslim-prayer-times-ann-arbor-mi/ (tool city key `ann-arbor-mi`). Masjid info from third-party listings. Linked from the Islamic date today page.
