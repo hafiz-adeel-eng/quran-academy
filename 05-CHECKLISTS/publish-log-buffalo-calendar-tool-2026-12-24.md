@@ -11,3 +11,6 @@
 ## Arlington, TX added
 - https://quranlyhub.com/muslim-prayer-times-arlington-tx/ (tool city key `arlington-tx`). Masjid names come from third-party listings, not verified with the masajid.
 - Link added on /locations/usa/dallas-fort-worth/ (page 1241, backup meta `_qh_backup_elementor_20261224`).
+
+## Louisville, KY added
+- https://quranlyhub.com/muslim-prayer-times-louisville-ky/ (tool city key `louisville-ky`). Masjid names from third-party listings. Linked from the Islamic date today page.
