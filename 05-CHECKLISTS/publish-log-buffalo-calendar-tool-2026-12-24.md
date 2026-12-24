@@ -1,0 +1,9 @@
+# Buffalo prayer times, Islamic calendar 2027, reusable prayer tool (2026-12-24)
+
+- https://quranlyhub.com/muslim-prayer-times-buffalo/ (page 4519, backup meta `_qh_backup_content_20261224`)
+- https://quranlyhub.com/islamic-calendar-2027/ (page 4520). Umm al-Qura (ICU). Static content.
+- Tool: `wp-content/novamira-sandbox/qh-buffalo-prayer.php`, shortcode `[qh_prayer_tool city="buffalo"]`.
+  Add a city: one line in `qh_pt_cities()`, a page with the shortcode, and post meta `_qh_prayer_city`. The city switcher appears once 2+ city pages are published.
+  One tool per page (uses element ids). Keep unique local content on every city page (no name-swap pages).
+- Verified: PHP times within 2 minutes of the adhanpy library (ISNA) on 7 dates incl. DST changes; no overflow or clipped cells at 360px and 1366px; tabs, month paging, method and Asr switches work; no JS errors.
+- Not verified: against a Buffalo masjid timetable; Print and Share buttons on real devices.
