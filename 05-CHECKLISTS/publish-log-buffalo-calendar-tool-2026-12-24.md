@@ -23,3 +23,6 @@
 
 ## Boston, MA added
 - https://quranlyhub.com/muslim-prayer-times-boston-ma/ (tool city key `boston-ma`). Link added on /locations/usa/boston/ (backup meta `_qh_backup_elementor_20261224`) and on the Islamic date today page. Masjid names from third-party sources.
+
+## Chicago, IL added
+- https://quranlyhub.com/muslim-prayer-times-chicago-il/ (tool city key `chicago-il`). Linked from the Islamic date today page and /locations/usa/chicago/ (if Elementor link added).
