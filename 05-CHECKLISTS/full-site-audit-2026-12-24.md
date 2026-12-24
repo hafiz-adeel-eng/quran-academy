@@ -36,3 +36,9 @@ Skills used: seo-audit, programmatic-seo.
 
 ## Jo naapa nahi gaya
 Core Web Vitals field data, GSC coverage/performance ka taaza data (aakhri export 13 Dec), Rich Results Test, backlinks, keyword rankings. LCP/CLS single lab run hain; GTM, Trustpilot aur Hostinger scripts block the.
+
+## Fixes applied 24 Dec (owner approved)
+1. `/who-wrote-the-quran/`: 2 base64 images moved to the media library. HTML 1.46 MB -> 174 KB, 0 JSON-LD errors. Backup: post meta `_qh_backup_b64_20261224` (post 2375).
+2. `wp-content/novamira-sandbox/.htaccess` added (deny all web access). site-inventory.json, drafts and PHP now 403; site still loads. Undo: delete the .htaccess. Backup files were not deleted.
+3. Internal links (`p.qh-related`) added on 14 pages/posts. Backups: post meta `_qh_backup_links_20261224`.
+4. New `novamira-sandbox/qh-category-excerpts.php`: category archives show a short description and a "Read:" link. `/category/locations/` 626 KB -> 164 KB, one H1. Undo: delete the file.
