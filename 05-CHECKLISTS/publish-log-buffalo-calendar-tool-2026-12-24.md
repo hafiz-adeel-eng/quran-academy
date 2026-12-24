@@ -14,3 +14,6 @@
 
 ## Louisville, KY added
 - https://quranlyhub.com/muslim-prayer-times-louisville-ky/ (tool city key `louisville-ky`). Masjid names from third-party listings. Linked from the Islamic date today page.
+
+## Portland, OR added
+- https://quranlyhub.com/muslim-prayer-times-portland-or/ (tool city key `portland-or`). Masjid names from third-party listings. Linked from the Islamic date today page.
